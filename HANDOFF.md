@@ -112,7 +112,6 @@ Examples of rules:
 - Description: required and maximum 50 characters
 - Transaction date: required and must parse as a real date
 - Purchase amount: positive
-- Purchase amount: maximum two decimal places
 
 **Why:** Invalid requests should be rejected before they reach business logic. The service layer stays focused on business behavior rather than HTTP input validation.
 
